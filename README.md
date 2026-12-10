@@ -4,6 +4,8 @@ A five-level Mario-style side-scrolling platformer starring Rupert and Bentley. 
 
 Play it here: [https://wash0988-a11y.github.io/super-rupert-bentley/](https://wash0988-a11y.github.io/super-rupert-bentley/)
 
+FF7 guide: [Final Fantasy VII Rebirth: First Playthrough Guide](https://wash0988-a11y.github.io/super-rupert-bentley/ff7-guide/)
+
 The whole game lives in `index.html` at the root of this repo, so GitHub Pages can serve it straight from `main`.
 
 ## The adventure
